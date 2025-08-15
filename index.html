@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Driving Range Essentials Bundle</title>
+  <meta name="description" content="Make practice perfect with five under-$30 golf tools that upgrade every range session. Curated picks with Amazon links." />
+  <style>
+    :root{
+      --bg:#000;
+      --fg:#fff;
+      --muted:#b7c0cc;
+      --accent:#0a84ff;
+      --accent-2:#3aa0ff;
+      --card:#0b0b0b;
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; background:var(--bg); color:var(--fg);
+      font-family: "Futura", "Futura PT", "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+    }
+    a{color:inherit; text-decoration:none}
+    .container{width:min(1180px, 92%); margin-inline:auto}
+    header{background:rgba(0,0,0,.85); padding:14px 0; border-bottom:1px solid rgba(255,255,255,.08)}
+    .nav{display:flex; justify-content:space-between; align-items:center}
+    .brand{display:flex; gap:12px; align-items:center}
+    .logo{width:32px; height:32px; border-radius:8px; background:linear-gradient(135deg, var(--accent), var(--accent-2));}
+    .btn{display:inline-block; padding:14px 20px; border-radius:999px; font-weight:800; background:var(--fg); color:#000}
+    .btn.blue{background:linear-gradient(135deg, var(--accent), var(--accent-2)); color:#00122a}
+    section{padding:56px 0}
+    h1{font-size: clamp(36px, 6vw, 60px); margin-bottom:14px}
+    .sub{color:var(--muted); max-width:780px; margin-bottom:18px}
+    .grid{display:grid; gap:18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr))}
+    .card{background:var(--card); border:1px solid rgba(255,255,255,.08); border-radius:var(--radius); padding:16px}
+    .price{color:#9bd0ff; font-weight:800}
+    ul.bullets{color:var(--muted); padding-left:18px}
+    footer{border-top:1px solid rgba(255,255,255,.08); color:var(--muted); padding:24px 0; font-size:14px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo"></div>
+        <b>Driving Range Essentials</b>
+      </div>
+      <div>
+        <a class="btn blue" href="#shop">Shop</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h1>Make practice perfect.</h1>
+      <p class="sub">Five small tools that create big gains: alignment, strike feedback, cleaner grooves, and consistent tee height.</p>
+      <a class="btn blue" href="#shop">Shop the bundle</a>
+    </div>
+  </section>
+
+  <section id="bundle">
+    <div class="container">
+      <h2>What's inside</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Assorted Plastic Driving Range Tees</h3>
+          <div class="price">Under $30</div>
+          <ul class="bullets"><li>Multiple heights</li><li>Durable, reusable</li></ul>
+          <a class="btn blue" href="PASTE_YOUR_AFFILIATE_LINK_HERE">View on Amazon</a>
+        </article>
+        <article class="card">
+          <h3>Impact Tape / Club Face Stickers</h3>
+          <div class="price">Under $30</div>
+          <ul class="bullets"><li>See strike location</li><li>Fix mishits fast</li></ul>
+          <a class="btn blue" href="PASTE_YOUR_AFFILIATE_LINK_HERE">View on Amazon</a>
+        </article>
+        <article class="card">
+          <h3>Alignment Sticks (Set of 2)</h3>
+          <div class="price">Under $30</div>
+          <ul class="bullets"><li>Dial in stance, aim</li><li>Bag-friendly</li></ul>
+          <a class="btn blue" href="PASTE_YOUR_AFFILIATE_LINK_HERE">View on Amazon</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="shop">
+    <div class="container">
+      <h2>Get the bundle</h2>
+      <p>Open the full bundle on Amazon as a list, then add what you need to cart.</p>
+      <a class="btn blue" href="PASTE_YOUR_IDEA_LIST_AFFILIATE_LINK_HERE">Open Amazon Bundle List</a>
+      <p class="sub">Disclosure: As an Amazon Associate, I earn from qualifying purchases.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <span>© <span id="year"></span> Driving Range Essentials</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
